@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-26T14:03:25.984997Z",
+  "fetched_at": "2026-12-27T14:20:36.436652Z",
   "source": "Texas County Public Records",
   "date_range": {
-    "start": "2026-12-19",
-    "end": "2026-12-26"
+    "start": "2026-12-20",
+    "end": "2026-12-27"
   },
   "total": 0,
   "with_address": 0,
